@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunfights | Redline RP Wiki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #070708; color: #f1f5f9; scroll-behavior: smooth; }
+        .redline-gradient { background: linear-gradient(90deg, #7f1d1d, #ef4444); }
+        .content-card { background: rgba(15, 15, 18, 0.95); border: 1px solid rgba(239, 68, 68, 0.1); backdrop-filter: blur(12px); }
+        .redline-border-left { border-left: 4px solid #ef4444; }
+        .glow-red { text-shadow: 0 0 20px rgba(239, 68, 68, 0.6); }
+        .prohibited-item { background: rgba(239, 68, 68, 0.05); border: 1px solid rgba(239, 68, 68, 0.1); padding: 1rem; border-radius: 0.75rem; transition: all 0.3s; }
+        .prohibited-item:hover { border-color: #ef4444; background: rgba(239, 68, 68, 0.1); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #070708; }
+        ::-webkit-scrollbar-thumb { background: #ef4444; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="sticky top-0 z-50 bg-black/90 border-b border-red-900/30 p-5 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="illégal.html" class="group flex items-center gap-3 text-slate-400 hover:text-red-500 transition-all font-bold uppercase tracking-tighter text-sm">
+                <i class="fa-solid fa-chevron-left group-hover:-translate-x-1 transition-transform"></i> Retour Illégal
+            </a>
+            <div class="text-2xl font-black italic tracking-tighter uppercase">Règles de <span class="text-red-600 italic font-black">Combat</span></div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 mt-16">
+
+        <div class="flex items-center gap-5 mb-12">
+            <div class="h-14 w-2 redline-gradient shadow-[0_0_15px_#ef4444]"></div>
+            <h1 class="text-5xl font-black text-white uppercase italic tracking-tighter glow-red">Règles de <span class="text-red-600">Gunfight</span></h1>
+        </div>
+
+        <div class="content-card p-8 rounded-2xl border-2 border-red-600/30 bg-red-600/5 mb-10 text-center">
+            <h3 class="text-2xl font-black text-white uppercase italic mb-4">✅ Priorité à la Scène RP</h3>
+            <p class="text-slate-300 leading-relaxed max-w-3xl mx-auto">
+                Vous avez l'obligation de prioriser les scènes RP avant d'engager un GF. Une simple altercation ne doit pas se régler par une fusillade. Il est nécessaire d'avoir une <span class="text-white font-bold italic underline">réelle rivalité établie</span>.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-ban text-red-600"></i> Interdictions en combat
+                </h3>
+                <div class="space-y-4">
+                    <div class="prohibited-item flex gap-4 items-start">
+                        <i class="fa-solid fa-mountain text-red-500 mt-1"></i>
+                        <p class="text-sm text-slate-400"><span class="text-white font-bold">Hauteurs :</span> Interdiction de prendre des hauteurs avant le début du GF. Placement libre seulement une fois enclenché.</p>
+                    </div>
+                    <div class="prohibited-item flex gap-4 items-start">
+                        <i class="fa-solid fa-kit-medical text-red-500 mt-1"></i>
+                        <p class="text-sm text-slate-400"><span class="text-white font-bold">Soins :</span> Interdiction de se soigner (bandage) durant l'affrontement.</p>
+                    </div>
+                    <div class="prohibited-item flex gap-4 items-start">
+                        <i class="fa-solid fa-person-falling-burst text-red-500 mt-1"></i>
+                        <p class="text-sm text-slate-400"><span class="text-white font-bold">Ragdoll :</span> Interdiction de simuler une chute au sol s'il vous reste de la vie.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-gavel text-red-600"></i> Engagement & Récidive
+                </h3>
+                <div class="space-y-4">
+                    <div class="prohibited-item flex gap-4 items-start">
+                        <i class="fa-solid fa-repeat text-red-500 mt-1"></i>
+                        <p class="text-sm text-slate-400"><span class="text-white font-bold">Récidive :</span> Interdiction de GF deux fois dans la même soirée contre le même groupe (Sauf accord GI).</p>
+                    </div>
+                    <div class="prohibited-item flex gap-4 items-start">
+                        <i class="fa-solid fa-comments text-red-500 mt-1"></i>
+                        <p class="text-sm text-slate-400"><span class="text-white font-bold">Sommations :</span> Interdiction d'engager sans échanges verbaux préalables et sans sommations claires.</p>
+                    </div>
+                    <div class="prohibited-item flex gap-4 items-start">
+                        <i class="fa-solid fa-car-side text-red-500 mt-1"></i>
+                        <p class="text-sm text-slate-400"><span class="text-white font-bold">Véhicules :</span> Utilisation interdite durant le GF (sauf pour fuir le LSPD).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 content-card p-8 rounded-2xl border-l-8 border-red-600 bg-black shadow-2xl">
+                <div class="flex flex-col md:flex-row items-center gap-8">
+                    <div class="text-6xl text-red-600 animate-pulse">
+                        <i class="fa-solid fa-skull-crossbones"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-black text-white uppercase italic mb-2">Attention : Conséquences RP</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Tout groupe qui engage un <span class="text-red-500 font-bold italic uppercase">Gunfight</span> s'expose systématiquement à des <span class="text-white font-black">MORTS RP DÉFINITIVES</span> sous décision du staff. Réfléchissez avant de sortir vos armes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="text-center py-20 mt-20 border-t border-white/5">
+        <p class="text-slate-800 text-[10px] uppercase tracking-[0.5em]">Section Gunfight - Wiki Redline RP</p>
+    </footer>
+
+</body>
+</html>

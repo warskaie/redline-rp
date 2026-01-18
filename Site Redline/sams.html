@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMS | Redline RP Wiki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0c; color: #f1f5f9; scroll-behavior: smooth; }
+        .redline-gradient { background: linear-gradient(90deg, #991b1b, #ef4444); }
+        .content-card { background: rgba(18, 18, 22, 0.9); border: 1px solid rgba(239, 68, 68, 0.1); backdrop-filter: blur(12px); }
+        .redline-border-left { border-left: 4px solid #ef4444; }
+        .glow-red { text-shadow: 0 0 20px rgba(239, 68, 68, 0.5); }
+        .medical-badge { background: rgba(239, 68, 68, 0.1); border: 1px solid #ef4444; color: #ef4444; padding: 4px 12px; border-radius: 6px; font-weight: 800; text-transform: uppercase; font-size: 0.75rem; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0a0c; }
+        ::-webkit-scrollbar-thumb { background: #ef4444; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="sticky top-0 z-50 bg-[#0a0a0c]/95 border-b border-red-600/20 p-5 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="légal.html" class="group flex items-center gap-3 text-slate-400 hover:text-white transition-all font-bold uppercase tracking-tighter text-sm">
+                <i class="fa-solid fa-chevron-left group-hover:-translate-x-1 transition-transform text-red-600"></i> Retour Légal
+            </a>
+            <div class="text-2xl font-black italic tracking-tighter uppercase">
+                SERVICES <span class="text-red-600 font-black">SAMS</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 mt-16">
+
+        <div class="flex items-center gap-5 mb-12">
+            <div class="h-14 w-2 redline-gradient shadow-[0_0_15px_#ef4444]"></div>
+            <h1 class="text-6xl font-black text-white uppercase italic tracking-tighter glow-red">Secteur <span class="text-red-600 italic">SAMS</span></h1>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-ambulance text-red-600"></i> Logistique
+                </h3>
+                <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i>
+                        <p>L'utilisation de vos véhicules à des fins personnelles est <span class="text-white font-bold">formellement interdite.</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left shadow-lg">
+                <div class="flex justify-between items-start mb-6">
+                    <h3 class="text-2xl font-extrabold text-white uppercase italic flex items-center gap-3">
+                        <i class="fa-solid fa-skull-crossbones text-red-600"></i> Illégal & Combat
+                    </h3>
+                    <span class="medical-badge">Priorité Vie</span>
+                </div>
+                <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+                    <p class="bg-red-600/10 p-4 rounded border-l-4 border-red-600">
+                        <span class="text-white font-bold">Coup de feu :</span> Interdiction de réanimer/soigner immédiatement. Vous devez attendre <span class="text-red-500 font-black">2 MINUTES</span> après le dernier coup de feu entendu.
+                    </p>
+                    <ul class="space-y-2">
+                        <li><i class="fa-solid fa-caret-right text-red-600 mr-2"></i> Une fois sur place, aucun groupe ne peut intervenir sur les corps.</li>
+                        <li><i class="fa-solid fa-caret-right text-red-600 mr-2"></i> Interdiction stricte de <span class="text-white font-bold underline">braquer</span> un EMS en service.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-heart-pulse text-red-600"></i> Immersion Patient
+                </h3>
+                <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+                    <p>Chaque citoyen a l'obligation de <span class="text-white font-bold">jouer ses scènes EMS</span> jusqu'au bout.</p>
+                    <p>Respectez vos <span class="text-white font-bold italic">ATA</span> et jouez votre <span class="text-white font-bold italic">Pain RP</span>. Les blessures par balle sont graves et doivent être traitées comme telles.</p>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-bed-pulse text-red-600"></i> Coma & Réanimation
+                </h3>
+                <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+                    <p>Il est interdit d'empêcher un EMS de réanimer une personne ou de cacher un corps.</p>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                        <p class="italic text-slate-400">
+                            Vous pouvez forcer l’EMS à attendre un <span class="text-white font-bold">maximum de 2 minutes</span>. Passé ce délai, la réanimation est obligatoire.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="text-center py-20 mt-20 border-t border-white/5">
+        <p class="text-slate-600 text-xs uppercase tracking-[0.4em]">Section Médicale SAMS - Redline RP</p>
+    </footer>
+
+</body>
+</html>

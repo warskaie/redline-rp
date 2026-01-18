@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Points Illégaux (LSPD) | Redline RP Wiki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0c; color: #f1f5f9; scroll-behavior: smooth; }
+        .redline-gradient { background: linear-gradient(90deg, #991b1b, #ef4444); }
+        .content-card { background: rgba(18, 18, 22, 0.9); border: 1px solid rgba(239, 68, 68, 0.1); backdrop-filter: blur(12px); }
+        .redline-border-left { border-left: 4px solid #ef4444; }
+        .glow-red { text-shadow: 0 0 20px rgba(239, 68, 68, 0.5); }
+        .warning-tag { color: #ef4444; font-weight: 800; font-size: 0.7rem; border: 1px solid rgba(239, 68, 68, 0.3); padding: 2px 6px; border-radius: 4px; background: rgba(239, 68, 68, 0.05); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0a0c; }
+        ::-webkit-scrollbar-thumb { background: #ef4444; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="sticky top-0 z-50 bg-[#0a0a0c]/95 border-b border-red-600/20 p-5 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="légal.html" class="group flex items-center gap-3 text-slate-400 hover:text-white transition-all font-bold uppercase tracking-tighter text-sm">
+                <i class="fa-solid fa-chevron-left group-hover:-translate-x-1 transition-transform text-red-600"></i> Retour Légal
+            </a>
+            <div class="text-2xl font-black italic tracking-tighter uppercase">
+                SURVEILLANCE <span class="text-red-600">ZONES</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 mt-16">
+
+        <div class="flex items-center gap-5 mb-12">
+            <div class="h-14 w-2 redline-gradient shadow-[0_0_15px_#ef4444]"></div>
+            <h1 class="text-6xl font-black text-white uppercase italic tracking-tighter glow-red">Points <span class="text-red-600">Illégaux</span></h1>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <div class="flex justify-between items-start mb-6">
+                    <h3 class="text-2xl font-extrabold text-white uppercase italic flex items-center gap-3">
+                        <i class="fa-solid fa-ghost text-red-600"></i> Drogues
+                    </h3>
+                    <span class="warning-tag">STRICT</span>
+                </div>
+                <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+                    <p class="bg-red-600/5 p-4 rounded border border-red-600/10 italic">
+                        Il est <span class="text-white font-bold underline">défendu</span> de camper ou d'effectuer des rondes fréquentes autour des lieux de traitement et de production.
+                    </p>
+                    <p>L'intervention sur ces points n'est autorisée qu'après avoir été <span class="text-white font-bold">explicitement alerté</span>.</p>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-fire text-red-600"></i> Quartiers Chauds
+                </h3>
+                <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+                    <p>Les quartiers ne constituent pas des zones de non-droit. Les forces de police gardent le <span class="text-white font-bold">droit de passage</span> lors de poursuites.</p>
+                    <div class="p-4 bg-white/5 rounded">
+                        <h4 class="text-white font-bold uppercase text-xs mb-2">Transactions & Info :</h4>
+                        <p class="italic">Limitez la prise d'information devant les quartiers de groupe. Il est interdit de surveiller ces zones sans cesse.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-magnifying-glass text-red-600"></i> Palpations
+                </h3>
+                <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+                    <p>Sur les points de vente, une palpation de sécurité est autorisée. </p>
+                    <div class="bg-red-600/10 p-4 rounded border-l-2 border-red-600">
+                        <span class="text-white font-bold uppercase text-xs">Règle de saisie :</span><br>
+                        Ne pas prendre en considération les armes, <span class="text-red-500 font-bold underline">SAUF</span> si l'arme a été vue sortie ou si des coups de feu ont retenti à votre arrivée.
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-eye text-red-600"></i> Contrôles
+                </h3>
+                <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+                    <p>Vous êtes autorisés à effectuer des contrôles réguliers sur les points suivants :</p>
+                    <ul class="list-disc list-inside space-y-2 text-white font-medium">
+                        <li>Go Fast</li>
+                        <li>Pêche illégale</li>
+                        <li>Zones de transactions (sous alerte)</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="text-center py-20 mt-20 border-t border-white/5">
+        <p class="text-slate-600 text-xs uppercase tracking-[0.4em]">Section LSPD / Surveillance - Wiki Redline RP</p>
+    </footer>
+
+</body>
+</html>

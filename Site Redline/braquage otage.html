@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Braquages & Otages | Redline RP Wiki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #070708; color: #f1f5f9; scroll-behavior: smooth; }
+        .redline-gradient { background: linear-gradient(90deg, #7f1d1d, #ef4444); }
+        .content-card { background: rgba(15, 15, 18, 0.95); border: 1px solid rgba(239, 68, 68, 0.1); backdrop-filter: blur(12px); }
+        .redline-border-left { border-left: 4px solid #ef4444; }
+        .glow-red { text-shadow: 0 0 20px rgba(239, 68, 68, 0.6); }
+        .type-badge { background: rgba(239, 68, 68, 0.1); border: 1px solid #ef4444; color: #ef4444; padding: 2px 8px; border-radius: 4px; font-size: 0.65rem; font-weight: 900; text-transform: uppercase; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #070708; }
+        ::-webkit-scrollbar-thumb { background: #ef4444; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="sticky top-0 z-50 bg-black/90 border-b border-red-900/30 p-5 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="illégal.html" class="group flex items-center gap-3 text-slate-400 hover:text-red-500 transition-all font-bold uppercase tracking-tighter text-sm">
+                <i class="fa-solid fa-chevron-left group-hover:-translate-x-1 transition-transform"></i> Retour Illégal
+            </a>
+            <div class="text-2xl font-black italic tracking-tighter uppercase">Règles de <span class="text-red-600">Braquage</span></div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-4 mt-16">
+
+        <div class="flex items-center gap-5 mb-12">
+            <div class="h-14 w-2 redline-gradient shadow-[0_0_15px_#ef4444]"></div>
+            <h1 class="text-5xl font-black text-white uppercase italic tracking-tighter glow-red">Braquages & <span class="text-red-600">Otages</span></h1>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6">🔫 Avantage & Drop</h3>
+                <div class="space-y-4 text-sm text-slate-400">
+                    <p class="bg-white/5 p-3 rounded border-l-2 border-white/20">L’avantage revient à celui qui possède le <span class="text-white font-bold italic">drop initial</span>.</p>
+                    <ul class="space-y-2 list-disc list-inside">
+                        <li>Le <span class="text-white">drop prime sur le nombre</span> si la cible est surprise ou non armée.</li>
+                        <li>Sortir une arme sous la menace = <span class="text-red-500 font-bold uppercase underline">No-Fear RP</span>.</li>
+                        <li><span class="text-white font-bold">Face-à-face :</span> Si drop simultané, priorité à la négociation (pas de tir gratuit).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl border-2 border-red-600/30 bg-red-600/5">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6">😱 Gestion des Otages</h3>
+                <div class="space-y-4 text-sm text-slate-300">
+                    <p>Rapidité & Discrétion exigées (<span class="text-white font-bold">30s environ</span>).</p>
+                    <p class="bg-black/60 p-3 rounded text-red-400 font-bold">INTERDIT : Braquer/Prendre en otage du personnel en service (EMS/Agents).</p>
+                    <ul class="space-y-1 text-xs italic">
+                        <li>Rançon : Max 5 000$ / otage (Total 15 000$ max).</li>
+                        <li>Interdiction de prendre de faux otages.</li>
+                        <li>Mort RP de l'otage possible si non-respect du Fear.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-card p-8 rounded-2xl border-l-8 border-red-600 mb-12 shadow-[0_0_40px_rgba(239,68,68,0.1)]">
+            <h3 class="text-2xl font-black text-red-600 uppercase italic mb-4">🚨 Braquage de Policier en service</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <p class="text-white font-bold mb-4">Autorisé UNIQUEMENT pour :</p>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li><i class="fa-solid fa-check text-green-500 mr-2"></i> Récupérer une arme lourde (Sniper/AK).</li>
+                        <li><i class="fa-solid fa-check text-green-500 mr-2"></i> Libérer un Lead de groupe.</li>
+                    </ul>
+                </div>
+                <div class="bg-black/40 p-4 rounded-xl border border-red-600/20">
+                    <p class="text-red-500 font-black uppercase text-xs mb-2">Sanction hors cadre :</p>
+                    <p class="text-white text-sm font-bold">PRISON FÉDÉRALE RP + WIPE COMPLET DU PERSONNAGE.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-card p-8 rounded-3xl overflow-hidden mb-12">
+            <h3 class="text-xl font-black text-white uppercase italic mb-8 flex items-center gap-3">
+                <i class="fa-solid fa-vault text-red-600"></i> Grille des Braquages
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs md:text-sm">
+                    <thead>
+                        <tr class="text-slate-500 uppercase font-black border-b border-white/10">
+                            <th class="pb-4">Type</th>
+                            <th class="pb-4 text-center">Attente LSPD</th>
+                            <th class="pb-4 text-center">Effectifs / Véhicules</th>
+                            <th class="pb-4 text-center">Otages</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-slate-300">
+                        <tr class="border-b border-white/5 bg-white/5">
+                            <td class="py-4 font-bold">ATM / Go Fast</td>
+                            <td class="text-center">5 MIN</td>
+                            <td class="text-center italic">Solo braqueur / 1 Véhicule</td>
+                            <td class="text-center font-bold text-red-500">INTERDIT</td>
+                        </tr>
+                        <tr class="border-b border-white/5">
+                            <td class="py-4 font-bold">Supérette / Maison</td>
+                            <td class="text-center">10 MIN</td>
+                            <td class="text-center italic">Solo braqueur / 1 Véhicule</td>
+                            <td class="text-center">1 Otage</td>
+                        </tr>
+                        <tr class="border-b border-white/5 bg-white/5">
+                            <td class="py-4 font-bold">Fleeca / Armurerie / Bijou</td>
+                            <td class="text-center">15 MIN</td>
+                            <td class="text-center italic">Min 3 braqueurs / 2 Véhicules</td>
+                            <td class="text-center font-bold">3 Minimum</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 font-bold text-red-500">Human Lab</td>
+                            <td class="text-center">Obligatoire</td>
+                            <td class="text-center italic">Min 6 braqueurs / 3 Véhicules</td>
+                            <td class="text-center font-bold">6 Minimum</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-4 justify-center">
+                <span class="type-badge">Groupes Officiels Uniquement (Gros braquages)</span>
+                <span class="type-badge">1 fois par semaine max</span>
+                <span class="type-badge text-white">Fuite à la nage interdite</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-4">☢️ Sanction No-Fear immédiate</h3>
+                <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                    Si une personne braquée ne respecte pas son Fear (fuite sous menace, arme sortie), le braqueur peut :
+                </p>
+                <div class="space-y-2 text-sm font-bold italic">
+                    <p class="text-red-500"><i class="fa-solid fa-caret-right mr-2"></i> SAISIR L'ARME DU JOUEUR</p>
+                    <p class="text-red-500"><i class="fa-solid fa-caret-right mr-2"></i> SAISIR TOUT LE CONTENU DES POCHES</p>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-4">🚗 Braquage Véhicule</h3>
+                <div class="space-y-3 text-xs text-slate-400">
+                    <p><span class="text-white font-bold">Validité :</span> Arme visible, courte distance, dans le champ de vision.</p>
+                    <p><span class="text-red-500 font-bold">Invalide :</span> Braquage en angle mort ou véhicule roulant trop vite pour percevoir la menace.</p>
+                    <p><span class="text-white font-bold">Légitimité tir :</span> Uniquement si réaction hostile (accélération volontaire, tentative de percuter).</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="text-center py-20 mt-20 border-t border-white/5">
+        <p class="text-slate-800 text-[10px] uppercase tracking-[0.5em]">Wiki Redline RP - Section Braquages</p>
+    </footer>
+
+</body>
+</html>

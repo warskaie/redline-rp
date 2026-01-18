@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Secteur Légal | Redline RP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background-color: #0a0a0c; color: #f1f5f9; font-family: 'Inter', sans-serif; }
+        .redline-gradient { background: linear-gradient(90deg, #991b1b, #ef4444); }
+        .glass-card { background: rgba(18, 18, 22, 0.9); border: 1px solid rgba(255, 255, 255, 0.05); transition: all 0.3s; }
+        .glass-card:hover { border-color: #ef4444; transform: translateY(-5px); }
+        .glow-red { text-shadow: 0 0 15px rgba(239, 68, 68, 0.5); }
+    </style>
+</head>
+<body class="pb-20">
+    <nav class="p-5 border-b border-white/5 mb-16">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="acceuille.html" class="text-slate-400 hover:text-white uppercase font-bold text-sm"><i class="fa-solid fa-arrow-left mr-2"></i> Accueil</a>
+            <div class="text-xl font-black italic tracking-tighter uppercase">Secteur <span class="text-red-600">Légal</span></div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-4">
+        <h1 class="text-5xl font-black uppercase italic mb-12 glow-red">Règlement <span class="text-red-600">Légal</span></h1>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass-card p-6 rounded-xl">
+                <i class="fa-solid fa-building-shield text-3xl text-red-600 mb-4"></i>
+                <h3 class="text-xl font-bold uppercase mb-2 italic">SASP</h3>
+                <p class="text-slate-400 text-sm mb-4">Procédures, codes radio et éthique des forces de l'ordre.</p>
+                <a href="SASP.html#" class="text-red-500 font-bold text-xs uppercase tracking-widest">Lire →</a>
+            </div>
+            <div class="glass-card p-6 rounded-xl">
+                <i class="fa-solid fa-kit-medical text-3xl text-red-600 mb-4"></i>
+                <h3 class="text-xl font-bold uppercase mb-2 italic">Courses Poursuite</h3>
+                <p class="text-slate-400 text-sm mb-4">Règles de réanimation, gestion des comas et zones d'intervention.</p>
+                <a href="cp.html#" class="text-red-500 font-bold text-xs uppercase tracking-widest">Lire →</a>
+            </div>
+            <div class="glass-card p-6 rounded-xl">
+                <i class="fa-solid fa-briefcase text-3xl text-red-600 mb-4"></i>
+                <h3 class="text-xl font-bold uppercase mb-2 italic">Points illégaux</h3>
+                <p class="text-slate-400 text-sm mb-4">Gestion des factures, contrats et publicité en ville.</p>
+                <a href="points illégaux.html#" class="text-red-500 font-bold text-xs uppercase tracking-widest">Lire →</a>
+            </div>
+            <div class="glass-card p-6 rounded-xl">
+                <i class="fa-solid fa-gavel text-3xl text-red-600 mb-4"></i>
+                <h3 class="text-xl font-bold uppercase mb-2 italic">SASP vs Illégal</h3>
+                <p class="text-slate-400 text-sm mb-4">Avocats, jugements et droits des citoyens en garde à vue.</p>
+                <a href="confrontation.html#" class="text-red-500 font-bold text-xs uppercase tracking-widest">Lire →</a>
+            </div>
+            <div class="glass-card p-6 rounded-xl">
+                <i class="fa-solid fa-landmark text-3xl text-red-600 mb-4"></i>
+                <h3 class="text-xl font-bold uppercase mb-2 italic">Notion SASP</h3>
+                <p class="text-slate-400 text-sm mb-4">Lois fondamentales, taxes et hiérarchie de l'État.</p>
+                <a href="notion sasp.html#" class="text-red-500 font-bold text-xs uppercase tracking-widest">Lire →</a>
+            </div>
+            <div class="glass-card p-6 rounded-xl">
+                <i class="fa-solid fa-wrench text-3xl text-red-600 mb-4"></i>
+                <h3 class="text-xl font-bold uppercase mb-2 italic">SAMS</h3>
+                <p class="text-slate-400 text-sm mb-4">Règles de dépannage sur route et modifications autorisées.</p>
+                <a href="sams.html#" class="text-red-500 font-bold text-xs uppercase tracking-widest">Lire →</a>
+            </div>
+            <div class="glass-card p-6 rounded-xl border-dashed border-red-600/50">
+                <i class="fa-solid fa-person text-3xl text-white mb-4"></i>
+                <h3 class="text-xl font-bold uppercase mb-2 italic">Notion SAMS</h3>
+                <p class="text-slate-400 text-sm mb-4">Règles de conduite, permis et comportement citoyen.</p>
+                <a href="notion sams.html#" class="text-red-500 font-bold text-xs uppercase tracking-widest">Lire →</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

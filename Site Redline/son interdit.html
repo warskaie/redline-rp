@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interdictions | Redline RP Wiki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0c;
+            color: #f1f5f9;
+            scroll-behavior: smooth;
+        }
+
+        .redline-gradient {
+            background: linear-gradient(90deg, #991b1b, #ef4444);
+        }
+
+        .content-card {
+            background: rgba(18, 18, 22, 0.9);
+            border: 1px solid rgba(239, 68, 68, 0.1);
+            backdrop-filter: blur(12px);
+        }
+
+        .redline-border-left {
+            border-left: 4px solid #ef4444;
+        }
+
+        .glow-red {
+            text-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+        }
+
+        .danger-zone {
+            background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(0, 0, 0, 0) 100%);
+            border: 2px solid #ef4444;
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0a0c; }
+        ::-webkit-scrollbar-thumb { background: #ef4444; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="sticky top-0 z-50 bg-[#0a0a0c]/95 border-b border-red-600/20 p-5 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="acceuille.html" class="group flex items-center gap-3 text-slate-400 hover:text-white transition-all font-bold uppercase tracking-tighter">
+                <i class="fa-solid fa-chevron-left group-hover:-translate-x-1 transition-transform text-red-600"></i> Retour
+            </a>
+            <div class="text-2xl font-black italic tracking-tighter">
+                REDLINE <span class="text-red-600">RP</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 mt-16">
+
+        <div class="flex items-center gap-5 mb-12">
+            <div class="h-14 w-2 redline-gradient shadow-[0_0_15px_#ef4444]"></div>
+            <h1 class="text-6xl font-black text-white uppercase italic tracking-tighter glow-red">Sont <span class="text-red-600">Interdits</span></h1>
+        </div>
+
+        <div class="bg-red-600/10 border border-red-600/30 p-6 rounded-xl mb-12 flex items-center gap-6">
+            <i class="fa-solid fa-triangle-exclamation text-4xl text-red-600 animate-pulse"></i>
+            <p class="text-slate-300 font-medium">
+                Le non-respect de ces règles peut entraîner des sanctions allant de l'avertissement au bannissement permanent selon la gravité. 
+                <span class="text-white font-bold">Nul n'est censé ignorer le règlement.</span>
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-users text-red-600"></i> Éthique & Respect
+                </h3>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Propos Haineux & Inappropriés</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Racisme, xénophobie, homophobie ou tout contenu haineux. Inclut également le contenu IRL religieux ou sexuel.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Insultes & Humiliations</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Insultes parentales interdites en HRP. Interdiction d'humilier (danses forcées, paroles heurtantes).</p>
+                    </div>
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Manque de respect aux femmes</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Les propos rabaissants basés sur le genre sont interdits. Toute insulte doit être justifiée par la scène RP exclusivement.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-microchip text-red-600"></i> Technique & Gameplay
+                </h3>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Vocal & HRP</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Vocal extérieur (Discord) et dialecte HRP en jeu interdits. Le modificateur de voix est banni.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Bugs & Triche</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Utilisation de bugs/glitches (sorties de cellule, use bug) interdite. Achat d'argent réel banni.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Publicités</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Toutes formes de publicité pour d'autres projets sont strictement interdites sur le serveur.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-id-card text-red-600"></i> Identité & Rôles
+                </h3>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Noms & Prénoms</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Doivent être cohérents et respectueux. Les noms trolls (Jean Naimare, etc.) et références au terrorisme sont passibles de ban permanent.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Sexe du Personnage</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Le sexe du personnage doit correspondre à celui du créateur. La personnalisation esthétique reste libre.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Masques en ville</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Port du masque/casque interdit en ville sauf lors d'actes illégaux (autorisé en moto).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-2xl font-extrabold text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-gavel text-red-600"></i> Administration
+                </h3>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">Arrogance en Ticket/Interadmin</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Le manque de respect envers le staff (bénévoles) n'a pas lieu d'être. Utilisez le système de plainte pour contester une décision.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-red-500 font-bold uppercase text-sm mb-1">RP Sexe</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed">Toléré uniquement si cohérent, dans des lieux privés avec des personnes majeures et consentantes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 danger-zone p-10 rounded-3xl mt-10">
+                <h2 class="text-4xl font-black text-center uppercase italic mb-8 glow-red">Types de RP <span class="text-red-600 underline">BANNIS</span></h2>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="bg-red-600 text-white px-6 py-2 rounded font-black text-sm tracking-widest shadow-lg shadow-red-600/20">PSYCHOPATHE</span>
+                    <span class="bg-red-600 text-white px-6 py-2 rounded font-black text-sm tracking-widest shadow-lg shadow-red-600/20">VIOLEUR</span>
+                    <span class="bg-red-600 text-white px-6 py-2 rounded font-black text-sm tracking-widest shadow-lg shadow-red-600/20">PÉDOPHILIE</span>
+                    <span class="bg-red-600 text-white px-6 py-2 rounded font-black text-sm tracking-widest shadow-lg shadow-red-600/20">EXHIBITIONNISTE</span>
+                    <span class="bg-red-600 text-white px-6 py-2 rounded font-black text-sm tracking-widest shadow-lg shadow-red-600/20">SUPER-HÉROS</span>
+                    <span class="bg-red-600 text-white px-6 py-2 rounded font-black text-sm tracking-widest shadow-lg shadow-red-600/20">TERRORISTE</span>
+                    <span class="bg-red-600 text-white px-6 py-2 rounded font-black text-sm tracking-widest shadow-lg shadow-red-600/20">SUPER MÉCHANT</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-20 mt-20 border-t border-white/5">
+        <div class="text-2xl font-black italic tracking-tighter mb-4">
+            REDLINE <span class="text-red-600">RP</span>
+        </div>
+        <p class="text-slate-600 text-xs uppercase tracking-[0.4em]">Propriété exclusive de Redline RP - Wiki Officiel</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki Redline RP | Règlement Officiel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f12; /* Un noir plus profond pour faire ressortir le rouge */
+            color: #f1f5f9;
+        }
+
+        .glass-card {
+            background: rgba(25, 25, 30, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: #ef4444; /* Rouge Redline */
+            box-shadow: 0 10px 30px -10px rgba(239, 68, 68, 0.3);
+        }
+
+        .redline-gradient {
+            background: linear-gradient(90deg, #b91c1c, #ef4444);
+        }
+
+        .redline-text {
+            color: #ef4444;
+        }
+        
+        /* Personnalisation de la barre de défilement */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f0f12; }
+        ::-webkit-scrollbar-thumb { background: #b91c1c; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <nav class="p-6 flex justify-center">
+        <img src="file:///C:/Users/elias/Desktop/Site%20Redline/Capture%20d%E2%80%99%C3%A9cran%202026-01-15%20234048.png" alt="Redline RP Logo" class="h-20 w-auto drop-shadow-[0_0_15px_rgba(239,68,68,0.5)]">
+    </nav>
+
+    <header class="py-8 px-4 text-center">
+        <h1 class="text-5xl font-extrabold mb-4 tracking-tighter uppercase">WIKI <span class="redline-text text-shadow-lg">REDLINE RP</span></h1>
+        <p class="text-slate-400 text-lg max-w-2xl mx-auto italic">"Dépassez les limites, respectez les règles."</p>
+        
+        <div class="mt-8 max-w-xl mx-auto relative">
+            <input type="text" id="searchInput" onkeyup="searchRules()" placeholder="Rechercher une règle ou une notion..." 
+                   class="w-full bg-slate-900/50 border border-slate-800 rounded-lg py-4 px-6 pl-14 focus:outline-none focus:border-red-600 transition-all text-white">
+            <i class="fa-solid fa-magnifying-glass absolute left-6 top-1/2 -translate-y-1/2 text-red-600"></i>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 pb-20">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="rulesGrid">
+            
+            <div class="glass-card p-6 rounded-xl rule-item">
+                <div class="w-12 h-12 redline-gradient rounded-lg flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-book text-xl text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2 uppercase tracking-wide">Notions RP</h3>
+                <p class="text-slate-400 text-sm mb-4">PowerGaming, Metagaming, FearRP et les bases fondamentales.</p>
+                <a href="notion RP.html#notions" class="redline-text font-bold hover:tracking-widest transition-all">VOIR LE RÈGLEMENT →</a>
+            </div>
+
+            <div class="glass-card p-6 rounded-xl rule-item">
+                <div class="w-12 h-12 redline-gradient rounded-lg flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-ban text-xl text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2 uppercase tracking-wide">Sont interdit</h3>
+                <p class="text-slate-400 text-sm mb-4">Protection de la communauté : règles contre la toxicité, le HRP et les comportements inappropriés.</p>
+                <a href="son interdit.html#zones-safe" class="redline-text font-bold hover:tracking-widest transition-all">VOIR LE RÈGLEMENT →</a>
+            </div>
+
+            <div class="glass-card p-6 rounded-xl rule-item">
+                <div class="w-12 h-12 redline-gradient rounded-lg flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-gears text-xl text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2 uppercase tracking-wide">Modification en jeu</h3>
+                <p class="text-slate-400 text-sm mb-4">Maintenir une expérience de jeu équitable et réaliste.</p>
+                <a href="modif ig.html#Système Illégal" class="redline-text font-bold hover:tracking-widest transition-all">VOIR LE RÈGLEMENT →</a>
+            </div>
+
+            <div class="glass-card p-6 rounded-xl rule-item">
+                <div class="w-12 h-12 redline-gradient rounded-lg flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-heart-pulse text-xl text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2 uppercase tracking-wide">Légal</h3>
+                <p class="text-slate-400 text-sm mb-4">LSPD, EMS, Gouvernement. Lois et procédures civiles.</p>
+                <a href="légal.html#Coma & Mort RP" class="redline-text font-bold hover:tracking-widest transition-all">VOIR LE RÈGLEMENT →</a>
+            </div>
+
+            <div class="glass-card p-6 rounded-xl rule-item">
+                <div class="w-12 h-12 redline-gradient rounded-lg flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-gun text-xl text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2 uppercase tracking-wide">Illégal</h3>
+                <p class="text-slate-400 text-sm mb-4">Gangs, Organisations, drogues et règles de braquage.</p>
+                <a href="illégal.html#Services Publics" class="redline-text font-bold hover:tracking-widest transition-all">VOIR LE RÈGLEMENT →</a>
+            </div>
+
+            <div class="glass-card p-6 rounded-xl rule-item">
+                <div class="w-12 h-12 redline-gradient rounded-lg flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-users text-xl text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2 uppercase tracking-wide">a voir</h3>
+                <p class="text-slate-400 text-sm mb-4">a voir</p>
+                <a href="reglement.html#Technique" class="redline-text font-bold hover:tracking-widest transition-all">VOIR LE RÈGLEMENT →</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-10 border-t border-slate-900">
+        <p class="text-slate-500 uppercase text-xs tracking-widest">© 2026 <span class="text-red-600 font-bold">Redline RP</span> - Tous droits réservés</p>
+    </footer>
+
+    <script>
+        function searchRules() {
+            let input = document.getElementById('searchInput').value.toLowerCase();
+            let items = document.getElementsByClassName('rule-item');
+            
+            for (let i = 0; i < items.length; i++) {
+                let text = items[i].innerText.toLowerCase();
+                if (text.includes(input)) {
+                    items[i].style.display = "block";
+                    items[i].style.opacity = "1";
+                } else {
+                    items[i].style.display = "none";
+                }
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notions RP | Redline RP Wiki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f12;
+            color: #f1f5f9;
+            scroll-behavior: smooth;
+        }
+
+        .redline-gradient {
+            background: linear-gradient(90deg, #b91c1c, #ef4444);
+        }
+
+        .content-card {
+            background: rgba(25, 25, 30, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+        }
+
+        .redline-border {
+            border-left: 4px solid #ef4444;
+        }
+
+        /* Effet de lueur sur le titre */
+        .glow-text {
+            text-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
+        }
+
+        /* Personnalisation de la barre de défilement */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f0f12; }
+        ::-webkit-scrollbar-thumb { background: #b91c1c; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="sticky top-0 z-50 bg-[#0f0f12]/90 backdrop-blur-md border-b border-white/5 p-4">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <a href="acceuille.html" class="flex items-center gap-2 text-slate-400 hover:text-red-500 transition-all font-bold uppercase tracking-tighter text-sm">
+                <i class="fa-solid fa-arrow-left"></i> Retour à l'accueil
+            </a>
+            <div class="text-white font-black tracking-tighter text-xl italic">
+                REDLINE <span class="text-red-600">RP</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-4 mt-12">
+        
+        <section id="notions">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-12 w-2 redline-gradient rounded-full"></div>
+                <h1 class="text-5xl font-extrabold text-white uppercase italic tracking-tighter glow-text">Notions <span class="text-red-600">RP</span></h1>
+            </div>
+
+            <p class="text-slate-400 mb-10 text-lg">Voici les règles fondamentales de conduite et de jeu de rôle à respecter obligatoirement sur Redline RP.</p>
+            
+            <div class="content-card p-8 rounded-2xl space-y-12 shadow-2xl">
+                
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">PowerGaming</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">Faire des actions qui ne seraient pas réalisables dans la vraie vie.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Sauter d'un immeuble, se relever et partir en courant n'est pas une option, tout comme rouler en supersportive sur une route de terre.</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">Mass RP</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">La ville n'est pas constituée que de joueurs. Gardez en tête que la ville est remplie de personnes, vous pouvez donc être vu par tout le monde en toutes circonstances.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Ce n'est pas parce que vous ne voyez pas de joueur EMS que vous pouvez vous balader dans l'hôpital. Même schéma pour les postes de police, les quartiers, etc.</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">Freekill</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">Tuer quelqu'un sans raison est strictement interdit. Le fait de se faire insulter ou autre ne justifie pas un tel acte.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Je fais un accident avec un joueur, nous commençons à nous disputer. Je décide de sortir mon couteau afin de le planter, puis mets le joueur coma.</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">Metagaming</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">Prendre des informations en dehors du jeu pour les transférer en jeu. (informations obtenues sur Discord, par le biais d'un ami, sur un stream, etc).</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Vous voyez l'identité d'un joueur que vous connaissez sur un stream, et vous allez la prendre en compte dans votre RP.</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">Carkill</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">Tuer une personne ou la percuter volontairement en faisant usage de sa voiture.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Je me dispute avec un joueur et je décide de lui rouler dessus pour l'embêter et prendre la fuite.</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">NoFear</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">Ne pas présenter de peur face à une situation qui le devrait.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Je suis actuellement en train de me faire menacer par une arme (peu importe laquelle) et je décide quand même d'insulter et de narguer.</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">PainRP</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">C'est une situation dans laquelle votre personnage souffre. Vous devez faire ressentir des émotions à votre personnage.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Je fais un accident de voiture frontal, je suis supposé exprimer la souffrance que je ressens par des cris, des pleurs...</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">Cohérence RP</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">Vous incarnez un rôle, donc jouez le à fond en toute cohérence et jusqu'au bout.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Vos noms et prénoms doivent être cohérents. (Les noms type "Jean Neymare" sont interdits).</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">Raccourci RP</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">Consiste à faire des conclusions hâtives sur le play d'un joueur ou d'une entreprise.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>L'individu est habillé en bleu, il est forcément membre des Marabunta car il porte cette couleur.</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">Force RP</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">Interdiction de forcer des scènes ou de mettre mal à l'aise les joueurs.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Avoir connaissance d'infos HRP ne vous donne pas le droit de forcer durant 1h pour les faire avouer en RP.</p>
+                    </div>
+                </div>
+
+                <div class="redline-border pl-6 group">
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase group-hover:text-red-500 transition-colors tracking-wide">Copbait</h3>
+                    <p class="text-slate-300 leading-relaxed text-lg">Provoquer les forces de l'ordre uniquement pour déclencher une course-poursuite.</p>
+                    <div class="mt-4 bg-red-600/10 border-l-2 border-red-600 p-4 rounded-r-lg">
+                        <p class="text-red-400 italic"><span class="font-bold uppercase not-italic mr-2">Exemple :</span>Passer plusieurs fois devant la police en les narguant pour être poursuivi.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-12 border-t border-white/5 mt-20">
+        <p class="text-slate-600 uppercase text-xs tracking-[0.2em]">© 2026 <span class="text-red-600 font-black">Redline RP</span></p>
+    </footer>
+
+</body>
+</html>

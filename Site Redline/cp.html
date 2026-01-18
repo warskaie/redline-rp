@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses Poursuites | Redline RP Wiki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0c; color: #f1f5f9; scroll-behavior: smooth; }
+        .redline-gradient { background: linear-gradient(90deg, #991b1b, #ef4444); }
+        .content-card { background: rgba(18, 18, 22, 0.9); border: 1px solid rgba(239, 68, 68, 0.1); backdrop-filter: blur(12px); }
+        .redline-border-left { border-left: 4px solid #ef4444; }
+        .glow-red { text-shadow: 0 0 20px rgba(239, 68, 68, 0.5); }
+        .time-badge { background: rgba(239, 68, 68, 0.2); color: #ef4444; padding: 2px 8px; border-radius: 4px; font-weight: 800; border: 1px solid rgba(239, 68, 68, 0.4); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0a0c; }
+        ::-webkit-scrollbar-thumb { background: #ef4444; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="sticky top-0 z-50 bg-[#0a0a0c]/95 border-b border-red-600/20 p-5 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="légal.html" class="group flex items-center gap-3 text-slate-400 hover:text-white transition-all font-bold uppercase tracking-tighter">
+                <i class="fa-solid fa-chevron-left group-hover:-translate-x-1 transition-transform text-red-600"></i> Retour Légal
+            </a>
+            <div class="text-2xl font-black italic tracking-tighter uppercase">Code <span class="text-red-600">Routier & Poursuites</span></div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 mt-16">
+
+        <div class="flex items-center gap-5 mb-12">
+            <div class="h-14 w-2 redline-gradient shadow-[0_0_15px_#ef4444]"></div>
+            <h1 class="text-6xl font-black text-white uppercase italic tracking-tighter glow-red">Courses <span class="text-red-600">Poursuites</span></h1>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-4">1. Règles Générales</h3>
+                <ul class="space-y-3 text-sm text-slate-400">
+                    <li><i class="fa-solid fa-check text-red-600 mr-2"></i> Fair-play et respect obligatoires.</li>
+                    <li><i class="fa-solid fa-check text-red-600 mr-2"></i> Tricherie/Exploits = Sanction immédiate.</li>
+                    <li><i class="fa-solid fa-check text-red-600 mr-2"></i> Participation = Acceptation du règlement.</li>
+                </ul>
+            </div>
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-4">2. Conditions</h3>
+                <ul class="space-y-3 text-sm text-slate-400">
+                    <li><i class="fa-solid fa-car text-red-600 mr-2"></i> Véhicules aux normes légales.</li>
+                    <li><i class="fa-solid fa-gun text-red-600 mr-2"></i> Armes interdites sauf événement spécifique.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="content-card p-8 rounded-2xl redline-border-left mb-8 shadow-xl">
+            <h3 class="text-2xl font-black text-white uppercase italic mb-6">3. Déroulement & Chocs</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+                <div class="space-y-4">
+                    <p class="bg-white/5 p-3 rounded">💥 <span class="text-white font-bold">Choc Basse vitesse :</span> Attendre <span class="time-badge">5 SECONDES</span></p>
+                    <p class="bg-white/5 p-3 rounded">💥 <span class="text-white font-bold">Choc Haute vitesse :</span> Attendre <span class="time-badge">10 SECONDES</span></p>
+                    <p class="bg-red-600/10 p-3 rounded border border-red-600/20">🔥 <span class="text-white font-bold">Choc Violent :</span> Véhicule immobilisé (Scène terminée).</p>
+                </div>
+                <div class="space-y-4 text-slate-400">
+                    <p><i class="fa-solid fa-circle-info text-red-600 mr-2"></i> Seuls les braqueurs donnent le top départ.</p>
+                    <p><i class="fa-solid fa-circle-info text-red-600 mr-2"></i> Interdiction d'intervenir si vous êtes extérieur à la scène.</p>
+                    <p><i class="fa-solid fa-circle-info text-red-600 mr-2"></i> Négociations : Pas d'ajout de renforts LSPD sauf si l'illégal en ajoute.</p>
+                    <p><span class="time-badge">DÈS 10 MIN</span> Autorisation de serrer sur les côtés (No PIT).</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div class="content-card p-8 rounded-2xl border-b-4 border-red-600">
+                <h3 class="text-xl font-black text-white uppercase italic mb-4">🔥 Côté Illégal</h3>
+                <ul class="space-y-4 text-sm text-slate-400">
+                    <li><span class="time-badge">DÈS 15 MIN</span> Pneus LSPD / Plan mule / Off road autorisés.</li>
+                    <li><span class="text-red-500 font-bold uppercase">Usage Armes :</span> Si vous tirez, vous risquez un jugement pour homicide et une <span class="underline">MORT RP</span> possible.</li>
+                    <li><span class="text-white font-bold">Pain RP :</span> Obligation de jouer la blessure après un crash.</li>
+                </ul>
+            </div>
+            <div class="content-card p-8 rounded-2xl border-b-4 border-blue-600">
+                <h3 class="text-xl font-black text-white uppercase italic mb-4">🚔 Côté LSPD</h3>
+                <ul class="space-y-4 text-sm text-slate-400">
+                    <li><span class="time-badge">MINIMUM 15 MIN</span> Interdiction de crever les pneus avant ce délai.</li>
+                    <li><span class="time-badge">MINIMUM 15 MIN</span> Interdiction d'utiliser les herses avant ce délai.</li>
+                    <li><span class="text-white font-bold italic">Fear LSPD :</span> L'agent doit jouer sa peur face au danger.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="content-card p-8 rounded-2xl mb-8">
+            <h3 class="text-2xl font-black text-white uppercase italic mb-6 text-center">Déploiement Maximal Autorisé</h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                    <thead>
+                        <tr class="border-b border-white/10 text-red-600 uppercase font-black">
+                            <th class="py-3">Type d'intervention</th>
+                            <th class="py-3">Effectifs LSPD</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-slate-300">
+                        <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                            <td class="py-3">ATM / Go Fast / Maison / Supérette</td>
+                            <td class="py-3">1 Véhicule</td>
+                        </tr>
+                        <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                            <td class="py-3">Armurerie / Fleeca / Bijouterie / Lab Humans</td>
+                            <td class="py-3">4 Véhicules + Hélico</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-red-600/10 border border-red-600/30 p-6 rounded-xl">
+                <h4 class="text-white font-bold uppercase mb-2">Interpellation</h4>
+                <p class="text-slate-400 text-xs italic">Alt-F4 interdit sous peine de ban. Un staff arbitre uniquement à la fin de la scène.</p>
+            </div>
+            <div class="bg-white/5 border border-white/10 p-6 rounded-xl">
+                <h4 class="text-white font-bold uppercase mb-2">Sanctions</h4>
+                <p class="text-slate-400 text-xs italic">Preuve vidéo (REC) obligatoire pour toute plainte. Les décisions du staff sont finales.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="text-center py-20 mt-20 border-t border-white/5">
+        <p class="text-slate-600 text-xs uppercase tracking-[0.4em]">Section Course Poursuite - Wiki Redline RP</p>
+    </footer>
+
+</body>
+</html>

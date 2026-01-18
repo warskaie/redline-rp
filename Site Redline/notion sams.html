@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notions SAMS | Redline RP Wiki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0c; color: #f1f5f9; scroll-behavior: smooth; }
+        .redline-gradient { background: linear-gradient(90deg, #991b1b, #ef4444); }
+        .content-card { background: rgba(18, 18, 22, 0.9); border: 1px solid rgba(239, 68, 68, 0.1); backdrop-filter: blur(12px); }
+        .redline-border-left { border-left: 4px solid #ef4444; }
+        .glow-red { text-shadow: 0 0 20px rgba(239, 68, 68, 0.5); }
+        .status-badge { background: rgba(239, 68, 68, 0.1); color: #ef4444; padding: 2px 8px; border-radius: 4px; font-weight: 800; font-size: 0.7rem; border: 1px solid rgba(239, 68, 68, 0.3); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0a0c; }
+        ::-webkit-scrollbar-thumb { background: #ef4444; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="sticky top-0 z-50 bg-[#0a0a0c]/95 border-b border-red-600/20 p-5 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="légal.html" class="group flex items-center gap-3 text-slate-400 hover:text-white transition-all font-bold uppercase tracking-tighter text-sm">
+                <i class="fa-solid fa-chevron-left group-hover:-translate-x-1 transition-transform text-red-600"></i> Retour Légal
+            </a>
+            <div class="text-2xl font-black italic tracking-tighter uppercase">ÉTHIQUE <span class="text-red-600 font-black">SAMS</span></div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 mt-16">
+
+        <div class="flex items-center gap-5 mb-12">
+            <div class="h-14 w-2 redline-gradient shadow-[0_0_15px_#ef4444]"></div>
+            <h1 class="text-6xl font-black text-white uppercase italic tracking-tighter glow-red">Notions <span class="text-red-600 italic">SAMS</span></h1>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-clipboard-user text-red-600"></i> Prise de Service
+                </h3>
+                <div class="space-y-4 text-sm leading-relaxed text-slate-300">
+                    <p>Il est obligatoire d'être en <span class="text-white font-bold">tenue et en service</span> pour effectuer des soins.</p>
+                    <p class="bg-red-600/10 p-3 rounded border border-red-600/20 italic">
+                        🚫 Interdiction de prendre son service uniquement pour sauver un ami ou sans intention de prendre des interventions.
+                    </p>
+                    <p>L'utilisation de l'hélicoptère est réservée exclusivement aux membres du <span class="text-white font-bold">Service Aérien</span>.</p>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-phone-volume text-red-600"></i> Priorité & Appels
+                </h3>
+                <div class="space-y-4 text-sm leading-relaxed text-slate-300">
+                    <p>Il est strictement <span class="text-white font-bold">interdit de faire des préférences</span> dans le traitement des appels ou des réanimations.</p>
+                    <div class="p-4 bg-white/5 rounded-xl border-l-2 border-red-600">
+                        <span class="text-red-500 font-bold uppercase text-[10px]">EXCEPTION :</span><br>
+                        Les demandes des services publics (<span class="text-white">LSPD, BCSO, Gouvernement</span>) sont prioritaires.
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-user-slash text-red-600"></i> Neutralité SAMS
+                </h3>
+                <div class="space-y-4 text-sm leading-relaxed text-slate-300">
+                    <p>Il est interdit aux EMS de s'impliquer dans une scène illégale ou d'en commettre, sauf s'ils en sont victimes.</p>
+                    <p><span class="text-white font-bold">Hall d'Accueil :</span> Aucun soin ne doit être pratiqué dans le hall de l'hôpital.</p>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl border-2 border-red-600/20 bg-red-600/5">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-skull text-red-600"></i> Mortalité (PK/CK)
+                </h3>
+                <div class="space-y-4 text-sm leading-relaxed text-slate-300">
+                    <div class="flex items-center justify-between bg-black/40 p-4 rounded-lg">
+                        <span class="text-slate-300">Seuil de morts par balle / Soirée</span>
+                        <span class="text-2xl font-black text-red-600">4</span>
+                    </div>
+                    <p class="italic text-xs text-red-400">
+                        Si un citoyen subit 4 morts par balle en une seule soirée, les EMS sont en droit de déclarer la mort définitive (Wipe/Mort RP) du personnage.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="text-center py-20 mt-20 border-t border-white/5">
+        <p class="text-slate-600 text-xs uppercase tracking-[0.4em]">Section Notions SAMS - Wiki Redline RP</p>
+    </footer>
+
+</body>
+</html>

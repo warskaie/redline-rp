@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mort RP & Tirs | Redline RP Wiki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #050505; color: #f1f5f9; scroll-behavior: smooth; }
+        .redline-gradient { background: linear-gradient(90deg, #450a0a, #ef4444); }
+        .content-card { background: rgba(10, 10, 12, 0.95); border: 1px solid rgba(239, 68, 68, 0.1); backdrop-filter: blur(12px); }
+        .redline-border-left { border-left: 4px solid #ef4444; }
+        .glow-red { text-shadow: 0 0 20px rgba(239, 68, 68, 0.6); }
+        .death-box { background: linear-gradient(180deg, rgba(239, 68, 68, 0.1) 0%, rgba(0,0,0,1) 100%); border: 1px solid rgba(239, 68, 68, 0.3); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        ::-webkit-scrollbar-thumb { background: #ef4444; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="sticky top-0 z-50 bg-black/95 border-b border-red-900/40 p-5 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="illégal.html" class="group flex items-center gap-3 text-slate-400 hover:text-red-500 transition-all font-bold uppercase tracking-tighter text-sm">
+                <i class="fa-solid fa-chevron-left group-hover:-translate-x-1 transition-transform"></i> Retour Illégal
+            </a>
+            <div class="text-2xl font-black italic tracking-tighter uppercase">Fin de <span class="text-red-600">Personnage</span></div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 mt-16">
+
+        <div class="flex items-center gap-5 mb-12">
+            <div class="h-14 w-2 redline-gradient shadow-[0_0_15px_#ef4444]"></div>
+            <h1 class="text-5xl font-black text-white uppercase italic tracking-tighter glow-red">Mort <span class="text-red-600 italic">RP</span></h1>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div class="content-card p-8 rounded-2xl death-box">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-skull-crossbones text-red-600"></i> Dossier Mort RP
+                </h3>
+                <div class="space-y-4 text-sm text-slate-300">
+                    <p class="p-4 bg-red-600/10 rounded border-l-4 border-red-600 font-bold italic">
+                        "Quitter un projet illégal ouvre la possibilité à votre Lead de vous Mort RP quand il le souhaite."
+                    </p>
+                    <p class="text-xs text-slate-500 italic uppercase">Interdictions post-mortem :</p>
+                    <ul class="space-y-2 text-xs">
+                        <li><i class="fa-solid fa-ban text-red-500 mr-2"></i> Transférer de l'argent ou des items à un "ami" avant le wipe.</li>
+                        <li><i class="fa-solid fa-ban text-red-500 mr-2"></i> Passer des biens d'un ancien perso à un nouveau.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-card p-8 rounded-2xl redline-border-left">
+                <h3 class="text-xl font-black text-white uppercase italic mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-hand-middle-finger text-red-600"></i> Comportements Prohibés
+                </h3>
+                <ul class="space-y-4 text-sm text-slate-400">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-600 mt-1"></i> <span>Interdiction de <span class="text-white font-bold underline">Trash / Uriner</span> sur un corps au sol.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-600 mt-1"></i> <span><span class="text-white font-bold">Drive-by :</span> Interdiction de tirer de l'intérieur d'un véhicule.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-600 mt-1"></i> <span><span class="text-white font-bold">Quartier :</span> Interdiction de tirer dans un quartier sans dossier validé.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-600 mt-1"></i> <span><span class="text-white font-bold">Unité X :</span> Interdiction d'utiliser l'unité X si un EMS/Policier est sur scène.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="content-card p-8 rounded-3xl mb-12">
+            <h3 class="text-2xl font-black text-white uppercase italic mb-8 flex items-center gap-3">
+                <i class="fa-solid fa-burst text-red-600"></i> Tirs dans les pneus
+            </h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="space-y-4">
+                    <h4 class="text-green-500 font-bold uppercase tracking-widest text-xs flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle"></i> Autorisé (Réaction Hostile)
+                    </h4>
+                    <div class="bg-green-500/5 border border-green-500/20 p-5 rounded-xl text-sm text-slate-400 leading-relaxed">
+                        <p>Le tir est permis si l'intercepteur est <span class="text-white">clairement visible</span>, l'arme braquée, et que le conducteur choisit délibérément de <span class="text-white font-bold">forcer le passage</span> au lieu de freiner ou coopérer.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="text-red-500 font-bold uppercase tracking-widest text-xs flex items-center gap-2">
+                        <i class="fa-solid fa-times-circle"></i> Interdit (Win-RP / Incohérent)
+                    </h4>
+                    <div class="bg-red-500/5 border border-red-500/20 p-5 rounded-xl text-sm text-slate-400 leading-relaxed">
+                        <ul class="space-y-2 list-disc list-inside">
+                            <li>Barrage impossible à anticiper.</li>
+                            <li>Piège sans aucune issue possible.</li>
+                            <li>Arrivée en angle mort sans temps de réaction.</li>
+                            <li>Interception irréaliste (ex: moto barrant un camion).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 p-6 bg-white/5 rounded-2xl border border-white/10">
+                <p class="text-xs text-slate-500 font-black uppercase mb-4">La fuite est considérée légitime si :</p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-[10px] text-center uppercase font-bold text-slate-300">
+                    <div class="p-2 border border-white/5 bg-black/40 rounded">Menace non perçue</div>
+                    <div class="p-2 border border-white/5 bg-black/40 rounded">Apparition tardive</div>
+                    <div class="p-2 border border-white/5 bg-black/40 rounded">Interception mal exécutée</div>
+                    <div class="p-2 border border-white/5 bg-black/40 rounded">Vitesse trop élevée</div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="text-center py-20 mt-20 border-t border-white/5">
+        <p class="text-slate-800 text-[10px] uppercase tracking-[0.5em]">Wiki Redline RP - Fin des règlements</p>
+    </footer>
+
+</body>
+</html>
